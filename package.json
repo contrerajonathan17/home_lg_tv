@@ -1,0 +1,17 @@
+{
+  "name": "home-lg-tv",
+  "version": "1.0.0",
+  "description": "Home minimalista estilo Apple para televisor LG webOS con respaldo de apps, puertos y propiedades",
+  "type": "module",
+  "scripts": {
+    "scan": "node server/scan-tv.js",
+    "start": "node server/index.js",
+    "spotify:auth": "node server/spotify-auth.js",
+    "build:webos": "node scripts/build-webos.js",
+    "package:ipk": "node scripts/build-webos.js && ares-package webos/app webos/service -o dist",
+    "deploy:tv": "npm run package:ipk && ares-install --device lgtv dist/com.local.homelgtv_1.0.0_all.ipk && ares-launch --device lgtv com.local.homelgtv"
+  },
+  "devDependencies": {
+    "@webos-tools/cli": "^3.2.6"
+  }
+}

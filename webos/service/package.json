@@ -1,0 +1,6 @@
+{
+  "name": "com.local.homelgtv.service",
+  "version": "1.0.0",
+  "description": "Servicio local SSAP para Home LG TV",
+  "main": "service.js"
+}

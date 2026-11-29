@@ -1,0 +1,21 @@
+{
+  "id": "com.local.homelgtv.service",
+  "description": "Servicio local para Home LG TV",
+  "services": [
+    {
+      "name": "com.local.homelgtv.service",
+      "description": "Puente local SSAP y Spotify para Home LG TV",
+      "commands": [
+        { "name": "launch", "public": true },
+        { "name": "switchInput", "public": true },
+        { "name": "volume", "public": true },
+        { "name": "system", "public": true },
+        { "name": "state", "public": true },
+        { "name": "refresh", "public": true },
+        { "name": "spotifyState", "public": true },
+        { "name": "spotifyControl", "public": true },
+        { "name": "weather", "public": true }
+      ]
+    }
+  ]
+}
